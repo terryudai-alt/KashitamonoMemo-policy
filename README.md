@@ -1,0 +1,1 @@
+# KashitamonoMemo-policy
